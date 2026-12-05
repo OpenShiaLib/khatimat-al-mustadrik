@@ -1,0 +1,20 @@
+slug: khatimat-al-mustadrik
+source_id: 9010
+source_key: "9010-ar-khatemat"
+title:
+  original: "خاتمه مستدرك الوسائل"
+  en: "Khatimat al-Mustadrik"
+author:
+  original: "میرزا حسین محدث نوری"
+language: "ar"
+volume_count: 9
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
