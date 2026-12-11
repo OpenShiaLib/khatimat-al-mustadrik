@@ -6,11 +6,8 @@ hero:
   title: "خاتمه مستدرك الوسائل المجلد 1"
   tagline: "992 فصلاً · 4021 صفحة طباعية · 21794 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/khatimat-al-mustadrik/releases/latest/download/khatimat-al-mustadrik-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/khatimat-al-mustadrik/releases/latest/download/khatimat-al-mustadrik-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/khatimat-al-mustadrik/releases/latest/download/khatimat-al-mustadrik-ar-volumes.zip
       icon: download
 ---
 
